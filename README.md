@@ -323,4 +323,4 @@ Overall, this internship strengthened my practical skills in Python, Pandas, SQL
 
 **Snethemba Asande Mthembu**
 
-Bachelor of Science(Mathematics Stream) majoring with Computer Science ad Data Science student at the University of KwaZulu-Natal (UKZN).
+Bachelor of Science(Mathematics Stream) majoring in Computer Science and Data Science at the University of KwaZulu-Natal (UKZN).
